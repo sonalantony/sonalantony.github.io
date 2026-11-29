@@ -1,14 +1,85 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <title>CAT Exam Progress Tracker</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sonal Antony — Portfolio</title>
+  <meta name="description" content="Portfolio of Sonal Antony: about, projects, skills and contact.">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>CAT Exam Progress Tracker</h1>
-    <div id="progress-container"></div>
-    <script src="script.js"></script>
+  <header class="nav">
+    <a class="logo" href="#top">Sonal Antony</a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+      <button id="theme" aria-label="Toggle dark mode">◐</button>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <p class="eyebrow">Hello, I'm</p>
+      <h1>Sonal Antony</h1>
+      <p class="tagline">[Your role / tagline — e.g. Developer, researcher and problem solver.]</p>
+      <div class="cta">
+        <a class="btn" href="#projects">View my work</a>
+        <a class="btn ghost" href="#contact">Get in touch</a>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About</h2>
+      <p>[Write 2–3 sentences about yourself: what you do, what you care about, and what you're working on now.]</p>
+      <p>[Optional: education, background, or interests outside of work.]</p>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Project One</h3>
+          <p>[Short description of the project and the problem it solves.]</p>
+          <p class="tags"><span>Tag</span><span>Tag</span></p>
+          <a href="https://github.com/sonalantony">View on GitHub →</a>
+        </article>
+        <article class="card">
+          <h3>Project Two</h3>
+          <p>[Short description of the project and the problem it solves.]</p>
+          <p class="tags"><span>Tag</span><span>Tag</span></p>
+          <a href="https://github.com/sonalantony">View on GitHub →</a>
+        </article>
+        <article class="card">
+          <h3>Project Three</h3>
+          <p>[Short description of the project and the problem it solves.]</p>
+          <p class="tags"><span>Tag</span><span>Tag</span></p>
+          <a href="https://github.com/sonalantony">View on GitHub →</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="chips">
+        <li>Skill 1</li><li>Skill 2</li><li>Skill 3</li><li>Skill 4</li>
+        <li>Skill 5</li><li>Skill 6</li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>I'd love to hear from you.</p>
+      <p>
+        <a href="mailto:your.email@example.com">your.email@example.com</a> ·
+        <a href="https://github.com/sonalantony">GitHub</a> ·
+        <a href="#">LinkedIn</a>
+      </p>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> Sonal Antony</footer>
+  <script src="script.js"></script>
 </body>
 </html>
