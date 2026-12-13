@@ -3,83 +3,54 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Sonal Antony — Portfolio</title>
-  <meta name="description" content="Portfolio of Sonal Antony: about, projects, skills and contact.">
-  <link rel="stylesheet" href="style.css">
+  <title>Sonal Antony — Not yet. Still becoming.</title>
+  <meta name="description" content="Sonal Antony — a personal record of ambition, experiments, failures, skills and work in robotics, AI, embedded systems and STEM education. Not a finished story. A work in progress.">
+  <meta name="theme-color" content="#050505">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Sonal Antony">
+  <meta property="og:title" content="Sonal Antony — Not yet. Still becoming.">
+  <meta property="og:description" content="A personal record of ambition, experiments, failures, skills and work. Not a finished story. A work in progress.">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23050505'/%3E%3Ctext x='16' y='24' font-family='Arial Black,Arial' font-weight='900' font-size='22' text-anchor='middle' fill='%23fff'%3ES%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
-  <header class="nav">
-    <a class="logo" href="#top">Sonal Antony</a>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#projects">Projects</a>
-      <a href="#skills">Skills</a>
-      <a href="#contact">Contact</a>
-      <button id="theme" aria-label="Toggle dark mode">◐</button>
-    </nav>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="bar">
+      <a class="brand" href="#/" aria-label="Sonal Antony — home">SONAL<sup>©</sup></a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      <nav id="primary-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#/journey" data-nav="journey">Journey</a></li>
+          <li><a href="#/work" data-nav="work">Work</a></li>
+          <li><a href="#/archive" data-nav="archive">Archive</a></li>
+          <li><a href="#/about" data-nav="about">About</a></li>
+          <li><a href="#/contact" data-nav="contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
 
-  <main id="top">
-    <section class="hero">
-      <p class="eyebrow">Hello, I'm</p>
-      <h1>Sonal Antony</h1>
-      <p class="tagline">[Your role / tagline — e.g. Developer, researcher and problem solver.]</p>
-      <div class="cta">
-        <a class="btn" href="#projects">View my work</a>
-        <a class="btn ghost" href="#contact">Get in touch</a>
-      </div>
-    </section>
-
-    <section id="about">
-      <h2>About</h2>
-      <p>[Write 2–3 sentences about yourself: what you do, what you care about, and what you're working on now.]</p>
-      <p>[Optional: education, background, or interests outside of work.]</p>
-    </section>
-
-    <section id="projects">
-      <h2>Projects</h2>
-      <div class="grid">
-        <article class="card">
-          <h3>Project One</h3>
-          <p>[Short description of the project and the problem it solves.]</p>
-          <p class="tags"><span>Tag</span><span>Tag</span></p>
-          <a href="https://github.com/sonalantony">View on GitHub →</a>
-        </article>
-        <article class="card">
-          <h3>Project Two</h3>
-          <p>[Short description of the project and the problem it solves.]</p>
-          <p class="tags"><span>Tag</span><span>Tag</span></p>
-          <a href="https://github.com/sonalantony">View on GitHub →</a>
-        </article>
-        <article class="card">
-          <h3>Project Three</h3>
-          <p>[Short description of the project and the problem it solves.]</p>
-          <p class="tags"><span>Tag</span><span>Tag</span></p>
-          <a href="https://github.com/sonalantony">View on GitHub →</a>
-        </article>
-      </div>
-    </section>
-
-    <section id="skills">
-      <h2>Skills</h2>
-      <ul class="chips">
-        <li>Skill 1</li><li>Skill 2</li><li>Skill 3</li><li>Skill 4</li>
-        <li>Skill 5</li><li>Skill 6</li>
-      </ul>
-    </section>
-
-    <section id="contact">
-      <h2>Contact</h2>
-      <p>I'd love to hear from you.</p>
-      <p>
-        <a href="mailto:your.email@example.com">your.email@example.com</a> ·
-        <a href="https://github.com/sonalantony">GitHub</a> ·
-        <a href="#">LinkedIn</a>
-      </p>
-    </section>
+  <main id="main" tabindex="-1">
+    <noscript>
+      <p class="noscript">Sonal Antony — a personal portfolio and career journal. This site needs JavaScript to load its content.</p>
+    </noscript>
   </main>
 
-  <footer>© <span id="year"></span> Sonal Antony</footer>
-  <script src="script.js"></script>
+  <footer class="site-footer">
+    <div class="bar">
+      <span>© <span id="year">2026</span> Sonal Antony</span>
+      <span>Not yet. Still becoming.</span>
+      <a href="#/" data-top>Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
 </body>
 </html>
